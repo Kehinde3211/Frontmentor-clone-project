@@ -1,0 +1,509 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(17, 16, 16);
+    width: 100vh;
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+}
+
+.first-line {
+    background-color: black;
+    height: 100px;
+    display: flex;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.button-join-now {
+    color: white;
+    background-color: red;
+    padding: 15px 30px;
+    font-size: 20px;
+    margin-left: 30px;
+    margin-top: 25px;
+}
+
+.netflix.logo {
+    height: 20px;
+    width: 20px;
+}
+
+.button-sign-in {
+    color: white;
+    border-color: white;
+    padding: 15px 27px;
+    font-size: 20px;
+    background-color: black;
+    margin-left: 20px;
+    margin-top: 25px;
+}
+
+.text-1 {
+    color: white;
+    margin-top: 38px;
+    margin-left: 750px;
+    font-size: 20px;
+}
+
+h1 {
+    margin-top: 250px;
+    color: white;
+    font-size: 70px;
+    margin-left: 72px;
+}
+
+p {
+    color: white;
+    font-size: 24px;
+    margin-left: 72px;
+    margin-top: 15px;
+    width: 100%;
+}
+
+.next {
+    color: white;
+    margin-top: 40px;
+    margin-left: 72px;
+    font-size: 25px;
+    font-weight: lighter;
+}
+
+.kraven {
+    margin-left: 72px;
+    margin-top: 20px;
+    width: 380px;
+}
+
+.kraven-1 {
+    margin-left: 190px;
+    font-size: 20px;
+}
+
+.your-next-watch {
+    display: flex;
+    position: relative;
+    right: 0;
+}
+
+.exterritorial {
+    width: 380px;
+    margin-top: 20px;
+    margin-left: 15px;
+}
+
+.exterritorial-1 {
+    margin-left: 150px;
+    font-size: 20px;
+}
+
+.jaat {
+    width: 380px;
+    margin-top: 20px;
+    margin-left: 15px;
+}
+
+.jaat-1 {
+    margin-left: 190px;
+    font-size: 20px;
+}
+
+.venom {
+    width: 380px;
+    margin-top: 20px;
+    margin-left: 15px;
+}
+
+.venom-1 {
+    margin-left: 100px;
+    font-size: 20px;
+}
+
+.sikandar {
+    width: 380px;
+    margin-top: 20px;
+    margin-left: 15px;
+}
+
+.sikandar-1 {
+    margin-left: 170px;
+    font-size: 20px;
+}
+
+.furious {
+    width: 380px;
+    margin-top: 20px;
+    margin-left: 15px;
+}
+
+.furious-1 {
+    margin-left: 100px;
+    font-size: 20px;
+}
+
+.havoc {
+    width: 380px;
+    margin-top: 20px;
+    margin-left: 15px;
+}
+
+.havoc-1 {
+    margin-left: 190px;
+    font-size: 20px;
+}
+
+.ko {
+    width: 380px;
+    margin-top: 20px;
+    margin-left: 15px;
+}
+
+.ko-1 {
+    margin-left: 200px;
+    font-size: 20px;
+}
+
+.attack {
+    width: 380px;
+    margin-top: 20px;
+    margin-left: 15px;
+}
+
+.attack-1 {
+    margin-left: 150px;
+    font-size: 20px;
+}
+
+.demon {
+    width: 380px;
+    margin-top: 20px;
+    margin-left: 15px;
+}
+
+.demon-1 {
+    margin-left: 150px;
+    font-size: 20px;
+}
+
+.exciting-movies {
+    display: flex;
+}
+
+.damsel {
+    margin-left: 72px;
+    margin-top: 20px;
+    width: 380px;
+}
+
+.damsel-1 {
+    margin-left: 210px;
+    font-size: 20px;
+}
+
+.lucy {
+    margin-left: 15px;
+    margin-top: 20px;
+    width: 380px;
+}
+
+.lucy-1 {
+    margin-left: 200px;
+    font-size: 20px;
+}
+
+.inside {
+    margin-left: 15px;
+    margin-top: 20px;
+    width: 380px;
+}
+
+.inside-1 {
+    margin-left: 100px;
+    font-size: 20px;
+}
+
+.sniper {
+    margin-left: 15px;
+    margin-top: 20px;
+    width: 380px;
+}
+
+.sniper-1 {
+    margin-left: 110px;
+    font-size: 20px;
+}
+
+.union {
+    margin-left: 15px;
+    margin-top: 20px;
+    width: 380px;
+}
+
+.union-1 {
+    margin-left: 170px;
+    font-size: 20px;
+}
+
+.red {
+    margin-left: 15px;
+    margin-top: 20px;
+    width: 380px;
+}
+
+.red-1 {
+    margin-left: 150px;
+    font-size: 20px;
+}
+
+.day {
+    margin-left: 15px;
+    margin-top: 20px;
+    width: 380px;
+}
+
+.day-1 {
+    margin-left: 150px;
+    font-size: 20px;
+}
+
+.lift {
+    margin-left: 15px;
+    margin-top: 20px;
+    width: 380px;
+}
+
+.lift-1 {
+    margin-left: 180px;
+    font-size: 20px;
+}
+
+.officer {
+    margin-left: 15px;
+    margin-top: 20px;
+    width: 380px;
+}
+
+.officer-1 {
+    margin-left: 120px;
+    font-size: 20px;
+}
+
+.kunfu {
+    margin-left: 15px;
+    margin-top: 20px;
+    width: 380px;
+}
+
+.kunfu-1 {
+    margin-left: 150px;
+    font-size: 20px;
+}
+
+.films {
+    margin-top: 60px;
+}
+
+.films-2 {
+    margin-top: 60px;
+}
+
+.hollywood {
+    display: flex;
+}
+
+.the {
+    margin-left: 72px;
+    margin-top: 20px;
+    width: 380px;
+}
+
+.the-1 {
+    margin-left: 180px;
+    font-size: 20px;
+}
+
+.mother {
+    margin-left: 15px;
+    margin-top: 20px;
+    width: 380px;
+}
+
+.mother-1 {
+    margin-left: 150px;
+    font-size: 20px;
+}
+
+.mowgli {
+    margin-left: 15px;
+    margin-top: 20px;
+    width: 380px;
+}
+
+.mowgli-1 {
+    margin-left: 75px;
+    font-size: 20px;
+}
+
+.house {
+    margin-left: 15px;
+    margin-top: 20px;
+    width: 380px;
+}
+
+.house-1 {
+    margin-left: 150px;
+    font-size: 20px;
+}
+
+.black {
+    margin-left: 15px;
+    margin-top: 20px;
+    width: 380px;
+}
+
+.black-1 {
+    margin-left: 150px;
+    font-size: 20px;
+}
+
+.badland {
+    margin-left: 15px;
+    margin-top: 20px;
+    width: 380px;
+}
+
+.badland-1 {
+    margin-left: 120px;
+    font-size: 20px;
+}
+
+.retro {
+    margin-left: 15px;
+    margin-top: 20px;
+    width: 380px;
+}
+
+.retro-1 {
+    margin-left: 180px;
+    font-size: 20px;
+}
+
+.godfather {
+    margin-left: 15px;
+    margin-top: 20px;
+    width: 380px;
+}
+
+.godfather-1 {
+    margin-left: 150px;
+    font-size: 20px;
+}
+
+.hidden {
+    margin-left: 15px;
+    margin-top: 20px;
+    width: 380px;
+}
+
+.hidden-1 {
+    margin-left: 150px;
+    font-size: 20px;
+}
+
+.warcraft {
+    margin-left: 15px;
+    margin-top: 20px;
+    width: 380px;
+}
+
+.warcraft-1 {
+    margin-left: 150px;
+    font-size: 20px;
+}
+
+.more {
+    margin-top: 60px;
+    margin-left: 550px;
+    font-size: 48px;
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+}
+
+.more-1 {
+    font-size: 28px;
+    margin-left: 430px;
+    width: 900px;
+    word-spacing: 2px;
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+}
+
+.botton {
+    height: 60px;
+    color: white;
+    background-color: red;
+    width: 160px;
+    margin-left: 800px;
+    margin-top: 60px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.read {
+    color: rgb(97, 93, 93);
+    font-size: 20px;
+    margin-top: 150px;
+    margin-left: 100px;
+}
+
+.question {
+    margin-top: 100px;
+    margin-left: 100px;
+    color: rgb(97, 93, 93);
+    font-size: 20px;
+}
+
+.last {
+    display: inline;
+}
+
+
+.faq {
+    margin-left: 100px;
+    font-size: 18px;
+    color: rgb(97, 93, 93);
+    margin-bottom: 30px;
+}
+
+.help {
+    font-size: 18px;
+    color: rgb(97, 93, 93);
+    margin-top: 40px;
+    margin-left: 150px;
+}
+
+.term {
+    font-size: 18px;
+    color: rgb(97, 93, 93);
+    margin-top: 40px;
+    margin-left: 100px;
+}
+
+.privacy {
+    font-size: 18px;
+    color: rgb(97, 93, 93);
+    margin-top: 40px;
+    margin-right: 50px;
+}
+
+a:link {
+    color: rgb(97, 93, 93);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
